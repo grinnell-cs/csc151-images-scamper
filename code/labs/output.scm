@@ -2,12 +2,12 @@
 ;; Some simple output functions
 ;;
 ;; Samuel A. Rebelsky
-;; Version of 24 November 2026
+;; Version of 25 November 2026
 
 (import canvas)
 (import reactive)
 
-(export _output_ screen reset! print! newline!)
+(export _output_ screen reset! print! newline! screen-text!)
 
 ;;; (stringify val) -> (any-of string? boolean?)
 ;;;   val : any
@@ -27,6 +27,9 @@
 ;;; of strings. 
 (define _output_
   (vector (list "")))
+
+(define _text-color_
+  (vector "black"))
 
 ;;; (reset!) -> void?
 ;;; Reset the output.
@@ -53,6 +56,15 @@
   (lambda ()
     (vector-set! _output_ 0 (cons "" (vector-ref _output_ 0)))))
 
+;;; (screen-text! color) -> void?
+;;;   color : color?
+;;; Set the screen text color
+(define screen-text!
+  (lambda (color)
+    (if (color? color)
+        (vector-set! _text-color_ 0 color)
+        (error "Not a valid color"))))
+
 ;;; (screen cols rows) -> canvas?
 ;;;   cols : integer?
 ;;;   rows : integer?
@@ -76,10 +88,11 @@
                            canv
                            10 (+ 5 (* 10 row))
                            (car remaining)
-                           11 "solid" "black")
+                           11 "solid" (vector-ref _text-color_ 0))
                          (kernel (+ 1 row) (cdr remaining)))))])
             (begin
-              (canvas-rectangle! canv 0 0 width height "outline" "black")
+              (canvas-rectangle! canv 0 0 width height "outline" 
+                                 (vector-ref _text-color_ 0))
               (kernel 1 (reverse (vector-ref _output_ 0))))))
         ; update
         (lambda (msg tmp)
