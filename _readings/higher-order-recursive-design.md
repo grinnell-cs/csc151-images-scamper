@@ -4,6 +4,9 @@ summary: |
   In this reading, we apply recursive design to higher-order procedures, revisiting the big three list functions: map, filter, and fold.
 ---
 
+_Warning! This reading was updated for Scamper in Fall 2026. Infelicities
+may remain._
+
 After writing many recursive functions you may have noticed general patterns in the code you wrote.
 For example, calculating the length of a list:
 
@@ -42,7 +45,7 @@ In all three cases:
 + In the recursive case, we apply a function (`+` or `cons`) to a value dependent on the head value of the list (`1` or `x`) and the result of recursively calling the function.
 
 In the spirit of functions-as-abstractions, can we write a function that captures this generic behavior?
-This line of investigation leads us back to the big three list functions, `map`, `filter`, and `reduce`/`foldl`/`foldr`!
+This line of investigation leads us back to the big three list functions, `map`, `filter`, and `reduce`.
 We motivate the design of *higher-order recursive functions* by examining their implementation and discuss their limitations in more detail.
 
 ## Map
@@ -53,7 +56,6 @@ For example, we can `(map increment nums)` to increment all the elements of `num
 How can we implement `map`?
 Let's try writing out the `inc-list-1` and `list-zero?` functions using recursion and note the similarities.
 
-{% capture code %}
 ~~~racket
 (define inc-list-1
   (lambda (lst)
@@ -67,9 +69,6 @@ Let's try writing out the `inc-list-1` and `list-zero?` functions using recursio
         null
         (cons (zero? (car lst)) (list-zero? (cdr lst))))))
 ~~~
-{% endcapture %}
-
-{% include toggle-field.html id="toggle-map-aux" button="Specialized mapping functions" text=code %}
 
 We can see that the functions are very similar:
 
@@ -80,10 +79,9 @@ We can use this recursive design to drive our implementation of `map`.
 We can also observe that the only difference in the two implementation is the *function* we apply to the head element.
 If we take one of the implementations and *abstract away* the applied function to an additional parameter, we also arrive at our desired function.
 
-{% capture code %}
 ~~~racket
 ;;; (map fun lst) -> list?
-;;;   fun : procedure? (unary)
+;;;   fun : procedure? 
 ;;;   lst : list?
 ;;; Returns a list in which each element is the corresponding element
 ;;; for lst with fun applied to it.
@@ -94,46 +92,10 @@ If we take one of the implementations and *abstract away* the applied function t
         (cons (f (car lst)) 
               (map f (cdr lst))))))
 ~~~
-{% endcapture %}
-
-{% include toggle-field.html id="toggle-map" button="map" text=code %}
 
 We have already seen and used `map` extensively as the backbone of our computational pipelines.
 Whenever we encounter a recursive function that is really just a `map` call, we should just use `map` instead.
-However, are there situations where we want to transform the elements of a list where we cannot not use `map`?
-
-Let's consider the problem of transforming a list of characters, presumed to be letters, into symbols denoting whether that character is a consonant (`'c`) or a vowel (`'v`).
-We can first write a function to test if an individual character is a vowel and then *lift* that to a list of characters with `andmap`.
-
-{% capture code %}
-~~~racket
-(define vowel?
-  (lambda (c)
-    (or (equal? c #\a)
-        (equal? c #\e)
-        (equal? c #\i)
-        (equal? c #\o)
-        (equal? c #\u))))
-
-(define list-of-vowels? (cut (andmap vowel? <>)))
-~~~
-{% endcapture %}
-
-{% include toggle-field.html id="toggle-vowel" button="vowel?" text=code %}
-
-This seems straightforward enough to write.
-However, we forgot a pesky corner case: the letter 'y':
-
-> 'y' is considered a vowel whenever it follows a consonant.
-> Otherwise it is a consonant itself.
-
-We can see more clearly now why `map` is now insufficient for perform this `vowel?` computation over a list of characters.
-We would need to extend `vowel?` with an extra argument---the previous letter in the sequence---in order to determine if an occurrence of 'y' is a vowel.
-However, `map`, by design, only takes functions of one argument!
-
-In general, `map` operates on each of its elements *individually*.
-We say that `map` is *non-contextual*: it only "knows" one element at a time and is not "aware" of its prior processing or what is coming up next.
-If our transformation requires information about the elements surrounding the one in question, we either need to consider another approach, *e.g.*, writing the recursive function by hand or generalizing `map` appropriately.
+However, as we've discovered in our exploration of recursion, there situations where we want to transform the elements of a list where we cannot not use `map`?
 
 ## Filter
 
@@ -174,7 +136,6 @@ Recall that `(reduce fun lst)` took two arguments as input:
 
 To get a better sense of what `reduce` is doing, let's again try writing specialized recursive functions `reduce-by-+` and `reduce-by-*` that reduce the list with `+` and `*`, respectively.
 
-{% capture code %}
 ~~~
 (define reduce-by-+
   (lambda (lst)
@@ -195,13 +156,8 @@ To get a better sense of what `reduce` is doing, let's again try writing special
 > (reduce-by-* (list 1 2 3 4 5))
 120
 ~~~
-{% endcapture %}
 
-{% capture caption %}
 Even though there are sensible values we can provide when the list is empty, we capture `reduce`'s behavior here where an error is given when the list is empty.
-{% endcapture %}
-
-{% include toggle-field.html id="toggle-reduce-aux" button="reduce-by examples" text=code caption=caption %}
 
 We can see from our implementations that `reduce` repeatedly applies the binary function (`+` or `*`) to the current element and the result of recursively processing the remainder of the list.
 With these concrete implementations, we can get more intuition about how `reduce` works:
@@ -225,7 +181,6 @@ And with this intuition and our two concrete implementations, we can derive the 
 
 And then turn this design into an implementation of `reduce`:
 
-{% capture code %}
 ~~~racket
 (define reduce-right
   (lambda (f lst)
@@ -235,107 +190,11 @@ And then turn this design into an implementation of `reduce`:
 ~~~
 
 ~~~racket
-> (reduce + (list 1 2 3 4 5))
+> (reduce-right + (list 1 2 3 4 5))
 15
-> (reduce * (list 1 2 3 4 5))
+> (reduce-right * (list 1 2 3 4 5))
 120
 ~~~
-{% endcapture %}
-
-{% include toggle-field.html id="toggle-reduce" button="reduce" text=code caption=caption %}
-
-**Initial values and fold**
-
-The restriction that `reduce` must take a non-empty list is burdensome.
-Many times, we want our functions to operate without having to provide special cases for when the input list is empty.
-A related issue is that the result of `reduce` must the same type as the elements of the input list.
-
-We can fix both of these issues by generalizing `reduce` to take an *initial value* as a third argument.
-This gives us a meaningful value to return in the base case.
-Furthermore, now the binary operation can produce a value of the same type as the initial value which doesn't have to be the same type as the list.
-We call this generalization `foldr`:
-
-{% capture code %}
-~~~racket
-(define foldr
-  (lambda (fun init lst)
-    (if (null? lst)
-        init
-        (fun (car lst)
-             (foldr fun init (cdr lst))))))
-
-> (foldr + 0 (list 1 2 3 4 5))
-15
-> (foldr * 1 (list 1 2 3 4 5))
-120
-~~~
-{% endcapture %}
-
-{% include toggle-field.html id="toggle-foldr" button="foldr" text=code %}
-
-**Direction of folding**
-
-Besides the inclusion of the `init` parameter, `foldr`'s definition is identical to `reduce`.
-Thus, we expect it to evaluate in a similar fashion:
-
-~~~racket
-    (foldr + 0 (list 1 2 3 4 5))
---> (+ 1 (foldr + 0 '(2 3 4 5)))
---> (+ 1 (+ 2 (foldr + 0 '(3 4 5))))
---> (+ 1 (+ 2 (+ 3 (foldr + 0 '(4 5)))))
---> (+ 1 (+ 2 (+ 3 (+ 4 (foldr + 0 '(5))))))
---> (+ 1 (+ 2 (+ 3 (+ 4 (+ 5 (foldr + 0 '()))))))
---> (+ 1 (+ 2 (+ 3 (+ 4 (+ 5 0)))))
---> 15
-~~~
-
-Note how we process the list!
-We proceed by first adding the last element `5` to the initial value `0` and then work from *right-to-left* in the list.
-This is why our implementation is called `foldr`---it is *right-associative* fold of the list.
-`foldl` is similar to `foldr` but proceeds in a *left-associative* manner.
-
-~~~racket
-    (foldl + 0 (list 1 2 3 4 5))
---> (foldl + (+ 0 1) '(2 3 4 5))
---> (foldl + (+ (+ 0 1) 2) '(3 4 5))
---> (foldl + (+ (+ (+ 0 1) 2) 3) '(4 5))
---> (foldl + (+ (+ (+ (+ 0 1) 2) 3) 4) '(5))
---> (foldl + (+ (+ (+ (+ (+ 0 1) 2) 3) 4) 5) '())
---> (+ (+ (+ (+ (+ 0 1) 2) 3) 4) 5)
-~~~
-
-Addition is a symmetric operator, so it doesn't matter whether we associate `+` to the left or to the right.
-However, this is not true in general, *e.g.*, suppose we use `string-append` to collapse a list of strings into a single string by joining all the strings together:
-
-~~~racket
-> (foldl string-append "" (list "!" "%" "#" "@"))
-"@#%!"
-> (foldr string-append "" (list "!" "%" "#" "@"))
-"!%#@"
-~~~
-
-The result is slightly counterintuitive until we consider how the arguments to `foldl` and `foldr` are arranged.
-From the [documentation](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29):
-
-> If foldl is called with n lists, then proc must take n+1 arguments.
-> The extra argument is the combined return values so far.
-> The proc is initially invoked with the first item of each list, and the final argument is init.
-
-In both cases `f` is called with the element of the list in first position and the accumulated result in the second position.
-(The standard library definitions of `foldl` and `foldr` generalize the computation to an arbitrary number of lists passed as input; our version only allows for one list.)
-We thus obtain the following expanded computation using `foldl`:
-
-~~~racket
-(string-append "@" (string-append "#" (string-append "%" (string-append "!" ""))))
-~~~
-
-And for `foldr`:
-
-~~~racket
-(string-append "!" (string-append "%" (string-append "#" (string-append "@" ""))))
-~~~
-
-Note that the inner-most calls involving the initial values are performed on the left-most element for `foldl` and the right-most element for `foldr`.
 
 ## Returning procedures
 
@@ -376,6 +235,22 @@ Let's test it out.
 (3 6 9)
 ```
 
+Note that some beginning programmers find it easier to explicitly name the result using `let`. For example.
+
+```
+(define make-multiplier
+  (lambda (n) 
+    ; Create and name the function
+    (let ([multiply-by-n
+           (lambda (v) 
+             (* n v))])
+      ; Return the function we just made.
+      multiply-by-n)))
+```
+
+You should use whichever of the two approaches makes the most sense
+to you. We'll try to use both in the following examples.
+
 We can use the same technique to build a version of the legendary
 *compose* operation that, given two functions, `f` and `g`, builds
 a function that applies `g` and then `f`.  (This version is a bit
@@ -393,6 +268,17 @@ simpler than the multi-parameter `o` you have been using.)
     (lambda (x)
       ; that procedure applies g, and then applies f.
       (f (g x)))))
+```
+
+Alternately, we can use `let` to temporarily name the procedure.
+
+```
+(define compose
+  (lambda (f g)
+    (let ([composed
+           (lambda (x)
+             (f (g x)))])
+      composed)))
 ```
 
 Here are some experiments with that procedure.
@@ -459,19 +345,28 @@ Okay, what does `left-section` look like? The definition is fairly
 straightforward.
 
 ```
-;;; (left-section binproc left) -> procedure?
-;;; (l-s binproc left) -> procedure?
-;;;   binproc : procedure? (two-parameter)
+;;; (left-section fun2 left) -> procedure?
+;;;   fun2 : procedure? (two-parameter)
 ;;;   left : any?
 ;;; Creates a one-parameter procedure by filling in the first parameter
-;;; of binproc. 
+;;; of fun2. 
 (define left-section
-  (lambda (binproc arg1)
+  (lambda (fun2 left)
     ; Build a new procedure of one argument
-    (lambda (arg2)
-      ; That calls binproc on the appropriate arguments
-      (binproc arg1 arg2))))
-(define l-s left-section)
+    (lambda (right)
+      ; That calls fun2 on the appropriate arguments
+      (fun2 left right))))
+```
+
+Alternately, we can write the following.
+
+```
+(define left-section
+  (lambda (fun2 left)
+    (let ([newfun
+           (lambda (right)
+             (fun2 left right))])
+       newfun)))
 ```
 
 How is `right-section` defined? We leave that as an exercise for the reader.
@@ -487,7 +382,3 @@ Write `(filter pred? lst)` based on the recursive design we described in the rea
 
 Implement `right-section` and conduct a few experiments to assure yourself that it works as expected.
 
-### Check 3: The power of fold (Optional)
-
-It is possible to write both `map` and `filter` using `fold`.
-Explain how to do so.

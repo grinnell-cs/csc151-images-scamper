@@ -9,6 +9,10 @@
 
 (export _output_ screen reset! print! newline! screen-text!)
 
+;;; text-size : integer?
+;;; The size of text.
+(define text-size 12)
+
 ;;; (stringify val) -> (any-of string? boolean?)
 ;;;   val : any
 ;;; Attempts to convert val to a string.
@@ -72,8 +76,8 @@
 ;;; A reactive canvas used to display output
 (define screen
   (lambda (cols rows)
-    (let ([width (* cols 7)]
-          [height (* rows 10)])
+    (let ([width (* cols 0.7 text-size)]
+          [height (* rows 1.1 text-size)])
       (reactive-canvas
         width height
         _output_
@@ -86,9 +90,9 @@
                        (begin 
                          (canvas-text! 
                            canv
-                           10 (+ 5 (* 10 row))
+                           text-size (+ 5 (round (* text-size row)))
                            (car remaining)
-                           11 "solid" (vector-ref _text-color_ 0))
+                           text-size "solid" (vector-ref _text-color_ 0))
                          (kernel (+ 1 row) (cdr remaining)))))])
             (begin
               (canvas-rectangle! canv 0 0 width height "outline" 
