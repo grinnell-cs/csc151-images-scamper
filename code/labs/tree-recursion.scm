@@ -518,7 +518,7 @@
                      ; (newline!)
                      (if (string-ci=? str current)
                          current
-                         (helper (- pos 1)))))))])
+                         (helper (+ pos 1)))))))])
       (helper 0))))
 
 ;; a. Explain, in your own words, how this procedure works.
