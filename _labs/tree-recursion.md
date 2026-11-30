@@ -5,16 +5,23 @@ summary: |
 notes: |
   This lab is on the long side.
 ---
+_Warning! This lab was updated for Scamper in Fall 2026. Infelicities may
+remain._
+
 ## Preparation
 
 a. Conduct your normal start-of-lab discussion.
 
-b. Grab the code file for the lab.
+b. Grab the code files for the lab.
 
-* [tree-recursion.rkt](../code/labs/tree-recursion.rkt)
+* [tree-recursion.scm](../code/labs/tree-recursion.scm)
+* [output.scm](../code/labs/output.scm)
+* [trees.scm](../code/labs/trees.scm)
 
-c. Do any other preliminaries listed in the lab.
+d. Upload all of othe files to Scamper.
+
+e. Put your names and such in `tree-recursion.scm`.
 
 ## Acknowledgements
 
-This lab was created in Fall 2020 as a hybrid of a wide variety of prior labs on binary trees.  It was updated slightly in Spring 2021. It's been updated again in subsequent semesters.
+This lab was created in Fall 2020 as a hybrid of a wide variety of prior labs on binary trees.  It was updated slightly in Spring 2021. It's been updated again in subsequent semesters. It was revised significantly for Scamper in Fall 2026.

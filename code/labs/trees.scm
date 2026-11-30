@@ -101,7 +101,7 @@
 ;;; Returns true iff val is the leaf of a binary search tree.
 (define leaf?
   (lambda (val)
-    (and (bt val)
+    (and (bt? val)
          (empty-tree? (binary-tree-left val))
          (empty-tree? (binary-tree-right val)))))
 
