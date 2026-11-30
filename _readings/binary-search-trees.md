@@ -3,6 +3,8 @@ title: Searching trees and binary search trees
 summary: |
   Just as we search lists for elements, we might also want to search trees for elements.  Here, we consider how to apply our recursive patterns for trees to the problem of searching for particular values.  We also explore a variant of binary trees called *binary search trees*.
 ---
+_Warning! This reading was updated for Scamper in Fall 2026. The code may not work perfectly in Scamper._
+
 In writing programs, we often find that we have to search for things: A value in a list, the index of that value, all values that meet a particular predicate, parts of a string that match a regular expression, and so on and so forth.
 
 It is therefore natural to expect that we will also want to search in the trees we are developing.
@@ -12,11 +14,11 @@ As you may recall, in [a recent reading](tree-recursion), we developed a basic p
 ```drracket
 (define binary-tree-proc
   (lambda (tree)
-      (if (empty-tree? tree)
-          (base-case)
-          (combine (process (bt/t tree))
-                   (binary-tree-proc (bt/l tree))
-                   (binary-tree-proc (bt/r tree))))))
+    (if (empty-tree? tree)
+        (base-case)
+        (combine (process (bt/t tree))
+                 (binary-tree-proc (bt/l tree))
+                 (binary-tree-proc (bt/r tree))))))
 ```
 
 We can use a variant of this pattern to search the tree for a value.
@@ -46,11 +48,8 @@ We can use a variant of this pattern to search the tree for a value.
        #f])))
 ```
 
-While this looks quite different from the earlier pattern, it has a similar
-concept.  Once again, we have a base case when the tree is empty.  In this
-ase, the base case is "the value is not there", or `#f`.  We're also combining
-information from the top, the left subtree, and the right subtree.  In particular,
-we're considering whether the value appears in any of those three places.
+While this looks somewhat different from the earlier pattern, it has a similar
+concept.  Once again, we have a base case when the tree is empty.  In this instance, the base case is "the value is not there", or `#f`.  We're also combining information from the top, the left subtree, and the right subtree.  In particular, we're considering whether the value appears in any of those three places.
 
 It's just more convenient to express it as a `cond`.
 
@@ -172,7 +171,7 @@ Here's a simple implementation of such a procedure for trees of strings.
 
 ```drracket
 ;;; (bst-find bst str) -> boolean?
-;;;   bst : treeof string?
+;;;   bst : (tree-of string?)
 ;;;   str : string
 ;;; Look for a string in a binary search tree of strings.
 ;;; When we say that bst is a binary search tree, we mean it is a binary
