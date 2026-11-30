@@ -3,7 +3,7 @@ title: "EBoard 36: Tree recursion (Section 1)"
 number: 36
 section: eboards
 held: 2026-11-30
-link: false
+link: true
 ---
 # {{ page.title }}
 
@@ -39,8 +39,10 @@ Administrative stuff
 
 * Once you've looked at a quiz during one class period, you may not take
   the quiz in another class period. (I thought this one was self-evident.)
-* I will continue to allow you to take quizzes during any of the sections.
-* I will continue to allow you to bring cheat sheets.
+* I will continue to allow you to take quizzes during any of the sections
+  or their quiz times.
+* I will continue to allow you to bring cheat sheets. Just don't cheat
+  with them.
 * Please respect my trust.
 
 ### Grade computation
@@ -98,6 +100,8 @@ in Scheme/Scamper.
     * Last new quiz day!
         * New topic: Tree recursion (today's topic)
         * New topic: Higher-order programming (Wednesday's topic)
+        * Lots of redos available
+        * Answer keys from pre-break coming soon
 * Due Sunday, 2026-12-07
     * Project presentation decks
 * Due Tuesday, 2026-12-08
@@ -111,6 +115,12 @@ in Scheme/Scamper.
             * [Submit MP5 first redo on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9080295)
 * Friday, 2026-12-11
     * Quizzes only available outside of class times.
+        * 7:30--8:00 a.m. EVERYONE
+        * 8:00--9:20 a.m. (for those not in Section 1)
+        * 9:30--11:00 a.m. (for those not in Section 2)
+        * 11:00--11:30 a.m. EVERYONE
+        * 2:40--4:00 p.m. (for those not in Section 3)
+        * 4:00--4:30 p.m. EVERYONE
 
 ### Upcoming activities
 
@@ -175,7 +185,7 @@ Misc
 
 _These do not earn tokens, but are worth your consideration._
 
-* Saturday, 5 December 2026, 10 a.m.--1:00 p.m., The Natatorium.
+* Saturday, 5 December 2026, 10:00 a.m.--1:00 p.m., The Natatorium.
   _Grinnell Diving Invite_
 
 Q&A
@@ -185,6 +195,12 @@ Q&A
 
 ### Project
 
+Can we use canvas stuff for the project?
+
+> Definitely!
+
+### Tree Recursion
+
 ### Miscellaneous
 
 Pop Quiz Answers
@@ -193,23 +209,44 @@ Pop Quiz Answers
 Lists: How do you determine if a list contains only one element without
 using `length`?
 
+> `(and (not (null? lst)) (null? (cdr lst)))`
+
 Strings: What function groups a bunch of strings together?
+
+> `string-append`
 
 Lists: How would you find the largest number in a list called `numbers`
 without using explicit recursion?
 
+> `(reduce max numbers)`
+
 Types: What are four types we've learned?
 
+> numbers, strings, characters, colors, drawings, lists, vectors, trees,
+  canvas (sort of), 
+
 What does `bt/l` stand for?
+
+> `binary-tree-left`, which grabs the left subtree of a binary tree.
 
 Pop Quiz
 --------
 
-Trees: How does tree recursion differ from list recursion?
+1. Trees: How does tree recursion differ from list recursion?
 
+2. Lists: How do we divide every element in a list called `numbers`
+   by two?
 
+3. Strings: What does `(substring "alphabetical" 3 7)` return?
+
+4. Anonymous functions: Rewrite `(lambda (x) (string-append x "X"))` with `l-s` or `r-s`.
+
+5. Numbers: What does `remainder` do?
 
 Lab
 ---
 
 Please get new versions of `trees.scm` and `output.scm`.
+
+Note: For `binary-tree-largest`, you shouldn't have a case for the empty
+tree since there is no largest value in the empty tree.
