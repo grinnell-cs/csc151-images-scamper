@@ -25,8 +25,28 @@ Administrative stuff
 ### Introductory Notes
 
 * Welcome back! I hope you had a great break!
+* Please fill out evaluation forms for the mentors and tutors. (Yes,
+  you get a token.) Sarah Dahlby Albright, our peer education
+  coordinator, uses the information to help select peer educators
+  for the next semester. She also uses the feedback to help our
+  peer educators grow in their skills. So please take the time to
+  fill it out.
+  <https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG>
+* Our graders are working on getting grades on the redos to you.
+* I'm working on getting grade reports to you.
+
+### Quiz policies
+
+* Once you've looked at a quiz during one class period, you may not take
+  the quiz in another class period. (I thought this one was self-evident.)
+* I will continue to allow you to take quizzes during any of the sections.
+* I will continue to allow you to bring cheat sheets.
+* Please respect my trust.
 
 ### Grade computation
+
+Here's the algorithm I intend to apply to compute your grade, expressed
+in Scheme/Scamper.
 
 ```
 ;;; (letter-grade las mps tokens missing) -> string?
@@ -48,7 +68,7 @@ Administrative stuff
       (let ([mp-charge (* 3 (min 0 (- mps 5)))]
             [token-charge (min 0 (floor (/ tokens 2)))]
             [missing-charge (min 0 (floor (/ (- 6 missing) 2)))]
-            [grade (+ las mp-charge token-charge missing-charge)]
+            [grade (max 0 (+ las mp-charge token-charge missing-charge))]
             [final-grade
              (cond 
                [(>= las cgrade)
@@ -60,23 +80,13 @@ Administrative stuff
         (vector-ref letters final-grade)))))
 ```
 
-### Quiz policies
-
-* Once you've looked at a quiz during one class period, you may not take
-  the quiz in another class period. (I thought this one was self-evident.)
-* I will continue to allow you to take quizzes during any of the sections.
-* I will continue to allow you to bring cheat sheets.
-* Please respect my trust.
-
 ### Upcoming work
 
 * Due Tuesday, 2026-12-01
-    * Readings
-        * [Tree recursion](../tree-recursion)
-        * [Binary search trees](../binary-search-trees)
-        * [Submit reading response on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9107442)
-    * Lab: [Binary trees](../labs/binary-trees)
-        * [Submit lab on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9118214)
+    * Reading: [Higher-order recursive design](../readings/higher-order-recursive-design)
+        * [Submit reading response on Gradescope](...)
+    * Lab: [Tree recursion](../labs/tree-recursion)
+        * [Submit lab on Gradescope](...)
         * Submit today (if you're in class)
 * Due Thursday, 2026-12-03
     * [Final project](../mps/final-project)
@@ -86,8 +96,8 @@ Administrative stuff
         * Grading is effort-based.
 * Friday, 2026-12-04
     * Last new quiz day!
-        * New topic: Tree recursion
-        * New topic: Higher-order programming
+        * New topic: Tree recursion (today's topic)
+        * New topic: Higher-order programming (Wednesday's topic)
 * Due Sunday, 2026-12-07
     * Project presentation decks
 * Due Tuesday, 2026-12-08
@@ -106,10 +116,27 @@ Administrative stuff
 
 Scholarly
 
-* Tuesday, 1 Decemmer 2026, Noon--1:00 p.m., JRC
+* Tuesday, 1 December 2026, Noon--1:00 p.m., White Room.
   _CS Table: Yash Gupta '20_
+* Thursday, 3 December 2026, 11:00 a.m.--Noon, JRC 101.
+  _Scholars' Convocation: Sherene Seikaly: From Baltimore to Beirut:
+   On the Question of Palestine_
+* Thursday, 3 December 2026, 6:00--9:00 p.m., JRC 101.
+  _The Humanities: Then, Now, and Forever_
+    * Includes dinner.
 
 Artistic/Cultural
+
+* Thursday, 3 December 2026, 7:30--9:00 p.m., Sebring-Lewis.
+  _Jazz Ensemble: The Nutcracker Suite)_
+* Friday, 4 December 2026, 7:30--9:30 p.m., The Wall.
+  _One Acts_
+* Saturday, 5 December 2026, 4:00--6:00 p.m., Herrick.
+  _Young, Gifted, and Black Gospel Concert_
+* Saturday, 5 December 2026, 4:00--6:00 p.m., Sebring-Lewis.
+  _Chamber Ensemble_
+* Friday, 5 December 2026, 7:30--9:30 p.m., The Wall.
+  _One Acts_
 
 Multicultural
 
@@ -126,9 +153,19 @@ Wellness
   _Yoga in the Museum_
 * Tuesday, 1 December 2026, 4:30--6:00 p.m., Bear P103.
   _Wellness Yoga_
+* Wednesday, 2 December 2026, 11:00 a.m.--1:00 p.m., JRC Lobby.
+  _Mom Hugs_ (perhaps Dad Hugs, too)
+* Friday, 4 December 2026, 4:00--5:00 p.m., HSSC A1231 (The Kernel).
+  _De-Stress for Success_
+* Friday, 4 December 2026, 5:00--7:00 p.m., JRC 101.
+  _High Tea, Totes, and Bookmarks, Oh My!_
 
 Misc
 
+* Wednesday, 2 December 2026, 6:00--8:30 p.m., HSSC Auditorium.
+  _Film Screening: Iowa and the Broken Circle_
+* Wednesday, 2 December 2026, 6:30--8:30 p.m., JRC 101.
+  _Grinnell Policy Challenge_
 * Wednesday, 2 December 2026, 8:00--9:00 p.m., Science 3820.
   _Mentor Session_
 * Thursday, 3 December 2026, 8:00--9:00 p.m., Science 3820.
@@ -137,6 +174,9 @@ Misc
 ### Other good things
 
 _These do not earn tokens, but are worth your consideration._
+
+* Saturday, 5 December 2026, 10 a.m.--1:00 p.m., The Natatorium.
+  _Grinnell Diving Invite_
 
 Q&A
 ---
@@ -150,49 +190,26 @@ Q&A
 Pop Quiz Answers
 ----------------
 
-Why do we need to add a helper procedure when doing vector recursion?
+Lists: How do you determine if a list contains only one element without
+using `length`?
 
-> We need to recurse over the position in the vector. Most typically,
-  the primary procedure does not take the position as a parameter. We
-  need a helper to make the position a parameter.
+Strings: What function groups a bunch of strings together?
 
-What should we get if we call `(car (vector 1 2 3))`?
+Lists: How would you find the largest number in a list called `numbers`
+without using explicit recursion?
 
-> `car` does not work on vectors. `car` only works on lists and pairs.
+Types: What are four types we've learned?
 
-Lists: List four procedures (other than the big three) that you can 
-use with lists.
-
-> `list-ref`, `list-take`, `list-drop`, `car`, `cdr`, `cons`, ...
-
-Lists: What function do you use to get the first `n` elements of a list?
-
-> `list-take`
-
-Testing: What are the parameters to `test-case`? (You need not get them 
-the correct order.)
-
-> `(test-case DESCRIPTION EQUALS? EXPECTED THUNK-TO-EXECUTE)`
-
-> A thunk is a zero-parameter procedure.
+What does `bt/l` stand for?
 
 Pop Quiz
 --------
 
-1. Lists: How do you determine if a list contains only one element without
-using `length`?
+Trees: How does tree recursion differ from list recursion?
 
-2. Strings: What function groups a bunch of strings together?
 
-3. Lists: How would you find the largest number in a list called `numbers`
-without using explicit recursion?
-
-4. Types: What are four types we've learned?
-
-5. What does `bt/l` stand for?
 
 Lab
 ---
 
-Note: If the link to `output.scm` gives you `trees.scm`, change the URL 
-manually.
+Please get new versions of `trees.scm` and `output.scm`.
