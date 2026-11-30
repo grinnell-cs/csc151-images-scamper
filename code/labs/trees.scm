@@ -2,7 +2,7 @@
 ;; A library of tree procedures
 ;;
 ;; Samuel A. Rebelsky
-;; Last updated 24 November 2026
+;; Last updated 30 November 2026
 
 (export empty-tree? empty-tree
         binary-tree? binary-tree 
