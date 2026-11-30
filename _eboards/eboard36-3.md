@@ -3,7 +3,7 @@ title: "EBoard 36: Tree recursion (Section 3)"
 number: 36
 section: eboards
 held: 2026-11-30
-link: false
+link: true
 ---
 # {{ page.title }}
 
@@ -25,13 +25,13 @@ Administrative stuff
 ### Introductory Notes
 
 * Welcome back! I hope you had a great break!
-* Please fill out evaluation forms for the mentors and tutors. (Yes,
-  you get a token.) Sarah Dahlby Albright, our peer education
-  coordinator, uses the information to help select peer educators
-  for the next semester. She also uses the feedback to help our
-  peer educators grow in their skills. So please take the time to
-  fill it out.
-  <https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG>
+* I hate computers and computer networks!
+* Please fill out [evaluation forms for the mentors and tutors](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG)
+    * Yes, you get a token. 
+    * Sarah Dahlby Albright, our peer education coordinator, uses the
+      information to help select peer educators for the next semester. 
+      She also uses the feedback to help our peer educators grow in their
+      skills. So please take the time to fill it out.
 * Our graders are working on getting grades on the redos to you.
 * I'm working on getting grade reports to you.
 
@@ -85,11 +85,11 @@ in Scheme/Scamper.
 ### Upcoming work
 
 * Due Tuesday, 2026-12-01
-    * Reading: [Higher-order recursive design](../readings/higher-order-recursive-design)
-        * [Submit reading response on Gradescope](...)
     * Lab: [Tree recursion](../labs/tree-recursion)
-        * [Submit lab on Gradescope](...)
+        * [Submit lab on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9129589)
         * Submit today (if you're in class)
+    * Reading: [Higher-order recursive design](../readings/higher-order-recursive-design)
+        * [Submit reading response on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9129600)
 * Due Thursday, 2026-12-03
     * [Final project](../mps/final-project)
         * [Submit final project on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9080373)
@@ -145,7 +145,7 @@ Artistic/Cultural
   _Young, Gifted, and Black Gospel Concert_
 * Saturday, 5 December 2026, 4:00--6:00 p.m., Sebring-Lewis.
   _Chamber Ensemble_
-* Friday, 5 December 2026, 7:30--9:30 p.m., The Wall.
+* Saturday, 5 December 2026, 7:30--9:30 p.m., The Wall.
   _One Acts_
 
 Multicultural
@@ -172,6 +172,7 @@ Wellness
 
 Misc
 
+* Fill out [the mentor/tutor evaluation](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG) THIS WEEK!
 * Wednesday, 2 December 2026, 6:00--8:30 p.m., HSSC Auditorium.
   _Film Screening: Iowa and the Broken Circle_
 * Wednesday, 2 December 2026, 6:30--8:30 p.m., JRC 101.
@@ -193,6 +194,11 @@ Q&A
 
 ### Administrative
 
+If we missed class before break, are we still responsible for the lab?
+
+> Yes. As long as you get it in before tomorrow night, I won't charge
+  a late fee.
+
 ### Project
 
 Can we use canvas stuff for the project?
@@ -206,25 +212,54 @@ Can we use canvas stuff for the project?
 Pop Quiz Answers
 ----------------
 
+1. Trees: What does `bt/t` stand for?
+
+> `binary-tree-top`, the element at the top of the tree.
+
+2. Lists: How do you determine if a list contains more than one element
+without using `length`?
+
+> (and (not (null? lst)) (not (null? (cdr lst))))
+
+3. Strings: What function extracts part of a string?
+
+> `substring`
+
+> `string-ref`
+
+4. Lists: How would you find the largest number in a list called `numbers`
+without using explicit recursion?
+
+> `(reduce max numbers)`
+
+5. Types: What are four types we've learned (other than strings)?
+
+> numbers, characters, colors, shapes/drawings, vectors, lists, trees,
+  hashes, images (for `pixel-map!`), 
+
 Pop Quiz
 --------
 
 1. Trees: How does tree recursion differ from list recursion?
 
-2. Lists: How do we multiply every element in a list called `numbers`
-   by two?
+2. Lists: How do we subtract 3 from every element in a list called `numbers`?
 
-3. Strings: What does `(substring "alphabetical" 0 5)` return?
+3. Strings: What does `(substring "alphabetical" 9 12)` return?
+                                   012345678901
 
-4. Anonymous functions: Rewrite `(lambda (x) (string-append "X" x))` with `l-s` or `r-s`.
+4. Anonymous functions: Rewrite `(lambda (n) (sqr (add1 n)))` with `o`.
 
-5. Numbers: What does `quotient` do and what's an instance in which
-it returns a different value than `/`?
+5. Numbers: What are three functions that "round" numbers to a neighboring
+   integer?
 
 Lab
 ---
 
-Please get new versions of `trees.scm` and `output.scm`.
+Please get new versions of `trees.scm` and `output.scm`. They have
+today's date on them.
 
 Note: For `binary-tree-largest`, you shouldn't have a case for the empty
 tree since there is no largest value in the empty tree.
+
+Note: There's a bug in `vector-find`. You should add 1 to the position
+rather than subtracting 1.

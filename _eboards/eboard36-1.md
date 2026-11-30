@@ -25,13 +25,12 @@ Administrative stuff
 ### Introductory Notes
 
 * Welcome back! I hope you had a great break!
-* Please fill out evaluation forms for the mentors and tutors. (Yes,
-  you get a token.) Sarah Dahlby Albright, our peer education
-  coordinator, uses the information to help select peer educators
-  for the next semester. She also uses the feedback to help our
-  peer educators grow in their skills. So please take the time to
-  fill it out.
-  <https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG>
+* Please fill out [evaluation forms for the mentors and tutors](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG)
+    * Yes, you get a token. 
+    * Sarah Dahlby Albright, our peer education coordinator, uses the
+      information to help select peer educators for the next semester. 
+      She also uses the feedback to help our peer educators grow in their
+      skills. So please take the time to fill it out.
 * Our graders are working on getting grades on the redos to you.
 * I'm working on getting grade reports to you.
 
@@ -85,11 +84,11 @@ in Scheme/Scamper.
 ### Upcoming work
 
 * Due Tuesday, 2026-12-01
-    * Reading: [Higher-order recursive design](../readings/higher-order-recursive-design)
-        * [Submit reading response on Gradescope](...)
     * Lab: [Tree recursion](../labs/tree-recursion)
-        * [Submit lab on Gradescope](...)
+        * [Submit lab on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9129589)
         * Submit today (if you're in class)
+    * Reading: [Higher-order recursive design](../readings/higher-order-recursive-design)
+        * [Submit reading response on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9129600)
 * Due Thursday, 2026-12-03
     * [Final project](../mps/final-project)
         * [Submit final project on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9080373)
@@ -172,6 +171,7 @@ Wellness
 
 Misc
 
+* Fill out [the mentor/tutor evaluation](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG) THIS WEEK!
 * Wednesday, 2 December 2026, 6:00--8:30 p.m., HSSC Auditorium.
   _Film Screening: Iowa and the Broken Circle_
 * Wednesday, 2 December 2026, 6:30--8:30 p.m., JRC 101.
