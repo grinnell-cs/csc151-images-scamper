@@ -25,20 +25,17 @@ Administrative stuff
 ### Introductory Notes
 
 * I hate computers. And networks.
+* Today is our last pop quiz.
 * Please fill out [evaluation forms for the mentors and tutors](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG)
 
 ### Upcoming work
 
-* Due Tuesday, 2026-12-01
-    * Lab: [Higher-order recursive design](../labs/higher-order-recursion)
-        * [Submit lab on Gradescope]()
-        * Submit today (if you're in class)
 * Due Thursday, 2026-12-03
+    * Lab: [Higher-order recursive design](../labs/higher-order-recursion)
+        * [Submit lab on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9129592)
+        * Submit today (if you're in class)
     * [Final project](../mps/final-project)
         * [Submit final project on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9080373)
-        * No late final projects accepted!
-        * Presentation submitted separately.
-        * Grading is effort-based.
 * Friday, 2026-12-04
     * Last new quiz day!
         * New topic: Tree recursion (today's topic)
@@ -69,14 +66,16 @@ Administrative stuff
 
 Scholarly
 
-* Tuesday, 1 December 2026, Noon--1:00 p.m., White Room.
-  _CS Table: Yash Gupta '20_
 * Thursday, 3 December 2026, 11:00 a.m.--Noon, JRC 101.
   _Scholars' Convocation: Sherene Seikaly: From Baltimore to Beirut:
    On the Question of Palestine_
 * Thursday, 3 December 2026, 6:00--9:00 p.m., JRC 101.
   _The Humanities: Then, Now, and Forever_
     * Includes dinner.
+* Tuesday, 8 December 2026, Noon--1:00 p.m., Whale Room.
+  _CS Table: ???_
+* Thursday, 10 December 2026, 4:15--5:15 p.m., Science 3821.
+  _CS Extras_
 
 Artistic/Cultural
 
@@ -88,10 +87,26 @@ Artistic/Cultural
   _Young, Gifted, and Black Gospel Concert_
 * Saturday, 5 December 2026, 4:00--6:00 p.m., Sebring-Lewis.
   _Chamber Ensemble_
-* Friday, 5 December 2026, 7:30--9:30 p.m., The Wall.
+* Saturday, 5 December 2026, 7:30--9:30 p.m., The Wall.
   _One Acts_
+* Sunday, 6 December 2026, 2:00--3:30 p.m., Sebring-Lewis.
+  _Oratorio Society: Darkness Into Light_
+* Sunday, 6 December 2026, 4:00--6:30 p.m., The Wall.
+  _One Acts_
+* Monday, 7 December 2026, 7:30--9:00 p.m., Sebring-Lewis.
+  _Grinnell Singers: To Stir All The Air Into Music_
+* Tuesday, 8 December 2026, 7:30--8:30 p.m., Sebring-Lewis.
+  _Percussion Ensemble: Flint and Steel_
+* Wednesday, 9 December 2026, 1:10--2:30 p.m., Bucksbaum Rotunda.
+  _Opening Reception: Graphic Medicine_
+* Thursday, 10 December 2026, 7:30--8:30 p.m., Bucksbaum Rotunda.
+  _Balinese Sound & Balinese Dance Ensemble_
 
 Multicultural
+
+* Monday, 7 December 2026, 7:00--8:30 p.m., Steiner 205.
+  _Superfest Showcase_, Showing the films _4 Years in a Row_, 
+  _Rubbers_, and _The Other Space_
 
 Peer
 
@@ -102,20 +117,24 @@ Wellness
 
 * Monday, 30 November 2026, 8:00--9:00 p.m., Prayer Garage in the CRSSJ.
   _Meditation Group_
-* Tuesday, 1 December 2026, 12:15--12:45 p.m., GCMoA.
-  _Yoga in the Museum_
-* Tuesday, 1 December 2026, 4:30--6:00 p.m., Bear P103.
-  _Wellness Yoga_
 * Wednesday, 2 December 2026, 11:00 a.m.--1:00 p.m., JRC Lobby.
   _Mom Hugs_ (perhaps Dad Hugs, too)
 * Friday, 4 December 2026, 4:00--5:00 p.m., HSSC A1231 (The Kernel).
   _De-Stress for Success_
 * Friday, 4 December 2026, 5:00--7:00 p.m., JRC 101.
   _High Tea, Totes, and Bookmarks, Oh My!_
+* Tuesday, 8 December 2026, 12:15--12:45 p.m., GCMoA.
+  _Yoga in the Museum_
+* Tuesday, 8 December 2026, 4:30--6:00 p.m., Bear P103.
+  _Wellness Yoga_
+* Tuesday, 8 December 2026, 5:00--8:00 p.m., HSSC North and South Atria.
+  _Therapy Dogs_
 
 Misc
 
 * Fill out [the mentor/tutor evaluation](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG) THIS WEEK!
+* Wednesday, 2 December 2026, 4:10--5:00 p.m., HSSC Global Media Event Space (HSSC N1164)
+  _Study Away 1st Steps Information Session_
 * Wednesday, 2 December 2026, 6:00--8:30 p.m., HSSC Auditorium.
   _Film Screening: Iowa and the Broken Circle_
 * Wednesday, 2 December 2026, 6:30--8:30 p.m., JRC 101.
@@ -131,6 +150,8 @@ _These do not earn tokens, but are worth your consideration._
 
 * Saturday, 5 December 2026, 10:00 a.m.--1:00 p.m., The Natatorium.
   _Grinnell Diving Invite_
+* Friday, 11 December 2026, 5:00--8:00 p.m., Field House.
+  _Indoor Track and Field Opener_
 
 Q&A
 ---
@@ -139,42 +160,12 @@ Q&A
 
 ### Project
 
-Can we use canvas stuff for the project?
-
-> Definitely!
-
-### Tree Recursion
+### Higher-order procedures
 
 ### Miscellaneous
 
 Pop Quiz Answers
 ----------------
-
-Lists: How do you determine if a list contains only one element without
-using `length`?
-
-> `(and (not (null? lst)) (null? (cdr lst)))`
-
-Strings: What function groups a bunch of strings together?
-
-> `string-append`
-
-Lists: How would you find the largest number in a list called `numbers`
-without using explicit recursion?
-
-> `(reduce max numbers)`
-
-Types: What are four types we've learned?
-
-> numbers, strings, characters, colors, drawings, lists, vectors, trees,
-  canvas (sort of), 
-
-What does `bt/l` stand for?
-
-> `binary-tree-left`, which grabs the left subtree of a binary tree.
-
-Pop Quiz
---------
 
 1. Trees: How does tree recursion differ from list recursion?
 
@@ -187,10 +178,9 @@ Pop Quiz
 
 5. Numbers: What does `remainder` do?
 
+Pop Quiz
+--------
+
 Lab
 ---
 
-Please get new versions of `trees.scm` and `output.scm`.
-
-Note: For `binary-tree-largest`, you shouldn't have a case for the empty
-tree since there is no largest value in the empty tree.
