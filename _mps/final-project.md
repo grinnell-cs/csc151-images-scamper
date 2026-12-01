@@ -61,7 +61,7 @@ Rather than just building whatever comes to mind, you should begin by coming up 
 
 Your group will give a 5-minute presentation to the class on your project on Monday, 7 December 2026. In your presentation, you should plan to discuss the original work, your design plans, show some images you geneated, and highlight one or more pieces of code you are most proud of. You should also be prepared to answer questions.
 
-You must submit the slide deck for your presentation (PDF or Powerpoint) along with your project file.
+You must submit the slide deck for your presentation (PDF or Powerpoint) on Sunday, 6 December 2026
 
 ### Time log
 
@@ -87,17 +87,23 @@ Each group member should individually reflect on what they learned in the projec
 What to submit
 --------------
 
+### On Thursday, 3 December 2026
+
 **Your code**, saved as `final-project.scm`. The file should include your _time log_, your _design discussion_, and _any notes you have on "outstanding code"_.
 
 **The original work(s)** that you are using as an inspiration.
 
 **Your sketch or sketches** as you reflect on the original image and how you will generalize it.
 
-**Your presentation** as a PDF or PowerPoint document. Please pick a team name and name it `Team.pdf` or `Team.pptx`, as appropriate.
-
 **Four examples of the results of your work**. If you are producing images, make them at least 600x500 no more than 3000x2000. Please name them after your team, such as `Team01.png`, `Team02.png`, `Team03.png`, and `Team04.png`, substituting the name of your team.
 
-**Learning summary** (submitted separately and individually). In two or three paragraphs, summarize what you learned from doing this project.  You will enter this on the assessment.
+### On Sunday, 6 December 2026
+
+**Your presentation** as a PDF or PowerPoint document. Please pick a team name and name it `Team.pdf` or `Team.pptx`, as appropriate.
+
+### On Tuesday, 8 December 2026
+
+**Learning summary** (submitted separately and individually). In two or three paragraphs, summarize what you learned from doing this project.  You will enter your responses on Gradescope.
 
 Setting project goals
 ---------------------
