@@ -144,7 +144,7 @@ Artistic/Cultural
   _Young, Gifted, and Black Gospel Concert_
 * Saturday, 5 December 2026, 4:00--6:00 p.m., Sebring-Lewis.
   _Chamber Ensemble_
-* Friday, 5 December 2026, 7:30--9:30 p.m., The Wall.
+* Saturday, 5 December 2026, 7:30--9:30 p.m., The Wall.
   _One Acts_
 
 Multicultural
