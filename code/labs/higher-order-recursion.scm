@@ -1,4 +1,4 @@
-;; CSC 151-NN (2026Fa)
+;; CSC 151-NN (Fall 2026)
 ;; Lab: Higher-order recursion
 ;; Authors: YOUR NAMES HERE
 ;; Date: THE DATE HERE
@@ -16,6 +16,7 @@
 ;; (Or you could write some tests, because it shouldn't be much more effort
 ;; than running experiments.)
 
+(import test)
 
 ;; +------------------------------------+-----------------------------
 ;; | Exercise 0: Review the self checks |
@@ -54,12 +55,12 @@
 (define add2 (right-section + 2))
 (define sub2 (right-section - 2))
 
-(test-case "add2: Quick test"
-           = 7
-           #(add2 5))
-(test-case "sub2: Quick test"
-           = 3
-           #(sub2 5))
+; (test-case "add2: Quick test"
+;            = 7
+;            #(add2 5))
+; (test-case "sub2: Quick test"
+;            = 3
+;            #(sub2 5))
 
 ;; +-------------------------------------+----------------------------
 ;; | Exercise 1: Reviewing the big three |
@@ -173,6 +174,7 @@
 
 ;; Write a procedure, `(make-multiplier n)`, that returns a new procedure
 ;; that takes one argument (say, `val`) and returns `n` times that number.
+;; You may not use any of the section procedures in writing `make-multiplier`.
 
 ;;; (make-multiplier n) -> procedure?
 ;;;   n : number?
@@ -182,10 +184,10 @@
   (lambda (n)
     0))
 
-(define multiply-by-5 (make-multiplier 5))
-(test-case "multiply-by-5 test one"
-           = 10
-           #(multiply-by-5 2))
+; (define multiply-by-5 (make-multiplier 5))
+; (test-case "multiply-by-5 test one"
+;            = 10
+;            #(multiply-by-5 2))
 
 ;; +--------------------------+---------------------------------------
 ;; | Exercise 4: Partitioning |
