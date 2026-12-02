@@ -227,3 +227,5 @@ Lab
 ---
 
 The correct version of the lab says "Fall 2026" at the top of the `.scm` file.
+
+Congratulations! You've made it through the last lab!
