@@ -78,12 +78,12 @@
   (lambda (fun lst)
     lst))
 
-; (reduce-right op (list v1 v2 ... vn))
+; (my-reduce-right op (list v1 v2 ... vn))
 ;   -> (op v1 (op v2 (op .... (op vn-1 vn))))
 ; For example,
 ; (reduce-right + (list 1 2 3 4 5))
 ;   -> (+ 1 (+ 2 (+ 3 (+ 4 5))))
-(define reduce-right
+(define my-reduce-right
   (lambda (op lst)
     0))
 
@@ -124,6 +124,19 @@
   (lambda (lst pred?)
     -1))
 
+; (test-case "i-o-m: odd number at position 0"
+;            = 0
+;            #(index-of-matching odd? (list 3 5 -1 4)))
+; (test-case "i-o-m: negative number at position 2"
+;            = 2
+;            #(index-of-matching negative? (list 3 5 -1 4)))
+; (test-case "i-o-m: even number at position 3"
+;            = 3
+;            #(index-of-matching even? (list 3 5 -1 4)))
+; (test-case "i-o-m: string at position 3"
+;            = 3
+;            #(index-of-matching string? (list 1 2 3 "four")))
+
 ;; b. Use `index-of-matching` to define `(my-index-of lst val)`, which 
 ;; behaves identically to the standard definition of `index-of`.  
 
@@ -143,28 +156,33 @@
 ;;; that `val` appears somewhere in `lst`.
 (define my-index-of
   (lambda (lst val)
-    (index-of-matching lst ???)))
+    (index-of-matching lst true?)) ; replace the `true?` with an appropriate predicate
 
-;; c. Rewrite `index-of-matching` so that it returns #f, rather than crashing,
-;; if the value isn't in the list.  You may find the following pattern
-;; helpful.
+; (test-case "mio: first"
+;            = 0
+;            (my-index-of (list "alpha" "bravo" "charlie" "delta" "echo") "alpha"))
+; (test-case "mio: middle"
+;            = 2
+;            (my-index-of (list "alpha" "bravo" "charlie" "delta" "echo") "charlie"))
+; (test-case "mio: last"
+;            = 2
+;            (my-index-of (list "alpha" "bravo" "charlie" "delta" "echo") "echo"))
 
-;;  (define proc
-;;    (lambda (params)
-;;      (if (base-case-test? params)
-;;          (base-case-computation params)
-;;          (let ([recursive-result (proc (simplify params))])
-;;            (and recursive-result ; That is, it's not false
-;;                 (combine (process params) recursive-result))))))
+;; c. Rewrite `index-of-matching` so that it returns -1, rather than crashing,
+;; if the value isn't in the list.  If your `index-of-matching` already returns 
+;; -1, you need not make changes.
 
-;;; (new-index-of-matching lst pred?) -> integer? or false?
+;; Note that best strategy is to write a helper procedure that takes the current
+;; position as a parameter.
+
+;;; (new-index-of-matching lst pred?) -> integer? 
 ;;;   lst : list?
 ;;;   pred? : procedure? (applicable to the elements of lst)
 ;;; Finds the index of the first value in `lst` for which `pred?`
-;;; holds.  If no such element exists, returns false (#f).
-(define new-index-of-matching
-  (lambda (lst pred?)
-    -1))
+;;; holds.  If no such element exists, returns false (-1).
+; (define index-of-matching
+;  (lambda (lst pred?)
+;    -1))
 
 ;; +--------------------------------+---------------------------------
 ;; | Exercise 3: Making multipliers |
