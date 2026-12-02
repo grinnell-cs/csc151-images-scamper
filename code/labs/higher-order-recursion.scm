@@ -161,13 +161,13 @@
 
 ; (test-case "mio: first"
 ;            = 0
-;            (my-index-of (list "alpha" "bravo" "charlie" "delta" "echo") "alpha"))
+;            #(my-index-of (list "alpha" "bravo" "charlie" "delta" "echo") "alpha"))
 ; (test-case "mio: middle"
 ;            = 2
-;            (my-index-of (list "alpha" "bravo" "charlie" "delta" "echo") "charlie"))
+;            #(my-index-of (list "alpha" "bravo" "charlie" "delta" "echo") "charlie"))
 ; (test-case "mio: last"
-;            = 2
-;            (my-index-of (list "alpha" "bravo" "charlie" "delta" "echo") "echo"))
+;            = 4
+;            #(my-index-of (list "alpha" "bravo" "charlie" "delta" "echo") "echo"))
 
 ;; c. Rewrite `index-of-matching` so that it returns -1, rather than crashing,
 ;; if the value isn't in the list.  If your `index-of-matching` already returns 
