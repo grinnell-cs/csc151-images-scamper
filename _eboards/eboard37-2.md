@@ -3,7 +3,7 @@ title: "EBoard 37: Higher-order functions (Section 2)"
 number: 37
 section: eboards
 held: 2026-12-02
-link: false
+link: true
 ---
 # {{ page.title }}
 
@@ -27,7 +27,6 @@ Administrative stuff
 * I hate computers. And networks.
 * Today is our last pop quiz.
 * Please fill out [evaluation forms for the mentors and tutors](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG). Please do it TODAY!
-* Friday's LAs/quizzes will be 7:30--8:30.
 * Reminder: If you grab a quiz in one section, you may not take that quiz
   again in another section. Doing so provides you the opportunity to look
   up answers. Even if you don't do so, it also provides your subconscious
@@ -43,8 +42,8 @@ Administrative stuff
         * [Submit final project on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9080373)
 * Friday, 2026-12-04
     * Last new quiz day!
-        * New topic: Tree recursion (today's topic)
-        * New topic: Higher-order programming (Wednesday's topic)
+        * New topic: Tree recursion (Monday's topic)
+        * New topic: Higher-order programming (today's topic)
         * Lots of redos available
         * Answer keys from pre-break coming soon
 * Due Sunday, 2026-12-07
@@ -105,8 +104,6 @@ Artistic/Cultural
   _Oratorio Society: Darkness Into Light_
 * Sunday, 6 December 2026, 4:00--6:30 p.m., The Wall.
   _One Acts_
-* Monday, 7 December 2026, 7:30--9:00 p.m., Sebring-Lewis.
-  _Grinnell Singers: To Stir All The Air Into Music_
 * Tuesday, 8 December 2026, 7:30--8:30 p.m., Sebring-Lewis.
   _Percussion Ensemble: Flint and Steel_
 * Wednesday, 9 December 2026, 1:10--2:30 p.m., Bucksbaum Rotunda.
@@ -124,6 +121,11 @@ Peer
 
 _Musical, theatric, sporting, academic, and similar events involving this 
 section's students are welcome._
+
+* Monday, 7 December 2026, 7:30--9:00 p.m., Sebring-Lewis.
+  _Grinnell Singers: To Stir All The Air Into Music_
+* Friday, 11 December 2026, 5:00--8:00 p.m., Field House.
+  _Indoor Track and Field Opener_
 
 Wellness
 
@@ -162,8 +164,6 @@ _These do not earn tokens, but are worth your consideration._
 
 * Saturday, 5 December 2026, 10:00 a.m.--1:00 p.m., The Natatorium.
   _Grinnell Diving Invite_
-* Friday, 11 December 2026, 5:00--8:00 p.m., Field House.
-  _Indoor Track and Field Opener_
 
 Q&A
 ---
@@ -179,12 +179,46 @@ Q&A
 Pop Quiz Answers
 ----------------
 
+1. Trees: How does tree recursion differ from list recursion?
+
+> In list recursion, we go in one direction, cdr'ing through the list.
+
+> In tree recursion, we often (but not always) go in two directions,
+  recursing on the left and right subtree.
+
+2. Lists: How do we multiply every element in a list called `numbers`
+   by two?
+
+> `(map (l-s * 2) numbers)`
+
+> `(map #(* 2 %1) numbers)`
+
+> `(map (lambda (x) (* 2 x)) numbers)`
+
+> `(let ([times2 (lambda (x) (* 2 x))]) (map times2 numbers))`
+
+3. Strings: What does `(substring "alphabetical" 0 5)` return?
+
+> `"alpha"`
+
+4. Anonymous functions: Rewrite `(lambda (x) (string-append "X" x))` 
+with `l-s` or `r-s`.
+
+> `(l-s string-append "X")`
+
+5. Numbers: What does `quotient` do and what's an instance in which
+it returns a different value than `/`?
+
+> `quotient` does integer division `(quotient 3 2)` is 1 (with a remainder
+  of 1). `(/ 3 2)` is 1.5
+
+
 Pop Quiz
 --------
 
 1. How do you define `left-section`? (No using `l-s` or `r-s`.)
 
-2. Anonymous functions: Rewrite `(lambda (x) (string-append x "X"))` 
+2. Anonymous functions: Rewrite `(lambda (x) (string-append "X" x))` 
 with `l-s` or `r-s`.
 
 3. How is tail recursion different from direct recursion?
@@ -199,3 +233,14 @@ Lab
 ---
 
 The correct version of the lab says "Fall 2026" at the top of the `.scm` file.
+
+Note: The test cases for `index-of-matching` have the parameters in the
+wrong order.
+
+Note: The test cases for `index-of` are missing the octothorpe. The last
+one is also incorrect.
+
+Sorry for the bugs in the lab. That's what I get for trying to update in
+the middle of class. 
+
+Congratulations! You made it through our last lab.

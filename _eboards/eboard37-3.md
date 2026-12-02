@@ -3,7 +3,7 @@ title: "EBoard 37: Higher-order functions (Section 3)"
 number: 37
 section: eboards
 held: 2026-12-02
-link: false
+link: true
 ---
 # {{ page.title }}
 
@@ -27,7 +27,6 @@ Administrative stuff
 * I hate computers. And networks.
 * Today is our last pop quiz.
 * Please fill out [evaluation forms for the mentors and tutors](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG). Please do it TODAY!
-* Friday's LAs/quizzes will be 7:30--8:30.
 * Reminder: If you grab a quiz in one section, you may not take that quiz
   again in another section. Doing so provides you the opportunity to look
   up answers. Even if you don't do so, it also provides your subconscious
@@ -43,8 +42,8 @@ Administrative stuff
         * [Submit final project on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9080373)
 * Friday, 2026-12-04
     * Last new quiz day!
-        * New topic: Tree recursion (today's topic)
-        * New topic: Higher-order programming (Wednesday's topic)
+        * New topic: Tree recursion (Monday's topic)
+        * New topic: Higher-order programming (Today's topic)
         * Lots of redos available
         * Answer keys from pre-break coming soon
 * Due Sunday, 2026-12-07
@@ -179,13 +178,42 @@ Q&A
 Pop Quiz Answers
 ----------------
 
+1. Trees: How does tree recursion differ from list recursion?
+
+> In list recursion, you call the function on the `cdr` of the list,
+  so there's one recursive call per recursive call.
+
+> In tree recursion, you usually call the function on both the 
+  left subtree and right subtree, so we have to deal with the results
+  of two recursive calls.
+
+2. Lists: How do we subtract 3 from every element in a list called `numbers`?
+
+> `(map (r-s - 3) numbers)`
+
+> `(map (lambda (x) (- x 3)) numbers)`
+
+> `(let ([sub3 (lambda (x) (- x 3))]) (map sub3 numbers))`
+
+3. Strings: What does `(substring "alphabetical" 9 12)` return?
+                                   012345678901
+> `"cal"`
+
+4. Anonymous functions: Rewrite `(lambda (n) (sqr (add1 n)))` with `o`.
+
+> `(o sqr add1)`
+
+5. Numbers: What are three functions that "round" numbers to a neighboring
+   integer?
+
+> `round`, `ceiling`, `floor`, `truncate`
+
 Pop Quiz
 --------
 
 1. How do you define `left-section`? (No using `l-s` or `r-s`.)
 
-2. Anonymous functions: Rewrite `(lambda (x) (string-append x "X"))` 
-with `l-s` or `r-s`.
+2. Anonymous functions: Rewrite `(lambda (n) (sqr (add1 n)))` with `o`.
 
 3. How is tail recursion different from direct recursion?
 
@@ -198,4 +226,6 @@ meaning as in "pop quiz".)
 Lab
 ---
 
-The correct version of the lab says "Fall 2026" at the top of the `.scm` file.
+I rewrote the lab last night. It had problems in the first section. I tried
+to fix those between classes. There were new problems in the second section.
+I tried to fix those after the second section. Fingers crossed!
