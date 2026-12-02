@@ -3,7 +3,7 @@ title: "EBoard 37: Higher-order functions (Section 1)"
 number: 37
 section: eboards
 held: 2026-12-02
-link: false
+link: true
 ---
 # {{ page.title }}
 
@@ -26,7 +26,12 @@ Administrative stuff
 
 * I hate computers. And networks.
 * Today is our last pop quiz.
-* Please fill out [evaluation forms for the mentors and tutors](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG)
+* Please fill out [evaluation forms for the mentors and tutors](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG). Please do it TODAY!
+* Friday's LAs/quizzes will be 7:30--8:30.
+* Reminder: If you grab a quiz in one section, you may not take that quiz
+  again in another section. Doing so provides you the opportunity to look
+  up answers. Even if you don't do so, it also provides your subconscious
+  the opportunity to mull on the problem/answers.
 
 ### Upcoming work
 
@@ -92,6 +97,8 @@ Artistic/Cultural
   _Young, Gifted, and Black Gospel Concert_
 * Saturday, 5 December 2026, 4:00--6:00 p.m., Sebring-Lewis.
   _Chamber Ensemble_
+* Saturday, 5 December 2026, 2:00--?:?? p.m., The Wall.
+  _One Acts_
 * Saturday, 5 December 2026, 7:30--9:30 p.m., The Wall.
   _One Acts_
 * Sunday, 6 December 2026, 2:00--3:30 p.m., Sebring-Lewis.
@@ -137,7 +144,7 @@ Wellness
 
 Misc
 
-* Fill out [the mentor/tutor evaluation](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG) THIS WEEK!
+* Fill out [the mentor/tutor evaluation](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG) TODAY!
 * Wednesday, 2 December 2026, 4:10--5:00 p.m., HSSC Global Media Event Space (HSSC N1164)
   _Study Away 1st Steps Information Session_
 * Wednesday, 2 December 2026, 6:00--8:30 p.m., HSSC Auditorium.
@@ -174,18 +181,49 @@ Pop Quiz Answers
 
 1. Trees: How does tree recursion differ from list recursion?
 
+> In list recursion, we only recurse in one direction (taking the cdr),
+in tree recursion, we often have to recurse in two directions (on
+both the left and right subtrees).
+
 2. Lists: How do we divide every element in a list called `numbers`
    by two?
 
+> `(map (r-s / 2) numbers)`.
+
+> `(map (lambda (x) (/ x 2)) numbers)`
+
+> `(let ([divide-by-two (lambda (x) (/ x 2))]) (map divide-by-two numbers))`
+
 3. Strings: What does `(substring "alphabetical" 3 7)` return?
+
+> `"habe"`
 
 4. Anonymous functions: Rewrite `(lambda (x) (string-append x "X"))` with `l-s` or `r-s`.
 
+> `(r-s string-append "X")`
+
 5. Numbers: What does `remainder` do?
+
+> Give you the remainder (what is left over) after whole number division
+  (quotient).
 
 Pop Quiz
 --------
 
+1. How do you define `left-section`? (No using `l-s` or `r-s`.)
+
+2. Anonymous functions: Rewrite `(lambda (x) (string-append x "X"))` 
+with `l-s` or `r-s`.
+
+3. How is tail recursion different from direct recursion?
+
+4. What is your favorite kind of pop (soda, soda pop)? You can also
+say "I don't like soda/pop/soda pop."
+
+5. What are three other words for pop? (They don't have to have the same
+meaning as in "pop quiz".)
+
 Lab
 ---
 
+The correct version of the lab says "Fall 2026" at the top of the `.scm` file.
