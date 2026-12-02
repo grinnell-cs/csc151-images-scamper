@@ -26,14 +26,14 @@
 
 ;; Driver: A
 
-;; a. Write `filter`.
+;; a. Write `my-filter`.
 
-;;; (filter proc? lst) -> list?
+;;; (my-filter proc? lst) -> list?
 ;;;   proc? : function?
 ;;;   lst : list?
 ;;; Select all of the elements of lst for which proc? holds.
 ;;; proc? must be legally applicable to all elements of lst.
-(define filter
+(define my-filter
   (lambda (proc? lst)
     lst))
 
@@ -41,14 +41,14 @@
 
 ;; b. Implement right section.
 
-;;; (right-section fun val) -> function?
+;;; (right-section fun right) -> function?
 ;;;   fun : function?
-;;;   val : any/c
+;;;   right: any
 ;;; Fill in one parameter to fun (a two-parameter function), returning a 
 ;;; new function.
 (define right-section
-  (lambda (fun val)
-    (lambda (x) x)))
+  (lambda (fun right)
+    (lambda (left) left)))
 
 ;; c. Verify that right section works as expected.
 
@@ -117,25 +117,26 @@
 
 ;;; (index-of-matching lst pred?) -> integer?
 ;;;   lst : list?
-;;;   pred? : procedure? (applicable to the elements of lst)
-;;; Finds the index of the first value in `lst` for which `pred?`
-;;; holds.  (pred? must hold for at least one element of lst)
+;;;   pred? : function?
+;;; Finds the index of the first value in `lst` for which `pred?` holds. 
+;;; `pred?` must be applicable to all elements of `lst`.
+;;; `pred?` must hold for at least one element of `lst`.
 (define index-of-matching
   (lambda (lst pred?)
     -1))
 
 ; (test-case "i-o-m: odd number at position 0"
 ;            = 0
-;            #(index-of-matching odd? (list 3 5 -1 4)))
+;            #(index-of-matching (list 3 5 -1 4) odd?))
 ; (test-case "i-o-m: negative number at position 2"
 ;            = 2
-;            #(index-of-matching negative? (list 3 5 -1 4)))
+;            #(index-of-matching (list 3 5 -1 4) negative?))
 ; (test-case "i-o-m: even number at position 3"
 ;            = 3
-;            #(index-of-matching even? (list 3 5 -1 4)))
+;            #(index-of-matching (list 3 5 -1 4) even?))
 ; (test-case "i-o-m: string at position 3"
 ;            = 3
-;            #(index-of-matching string? (list 1 2 3 "four")))
+;            #(index-of-matching (list 1 2 3 "four") string?))
 
 ;; b. Use `index-of-matching` to define `(my-index-of lst val)`, which 
 ;; behaves identically to the standard definition of `index-of`.  
@@ -151,12 +152,12 @@
 
 ;;; (my-index-of lst val) -> integer?
 ;;;   lst : list?
-;;;   val : any?
+;;;   val : any
 ;;; Finds the index of the first appearance of `val`.  Assumes
 ;;; that `val` appears somewhere in `lst`.
 (define my-index-of
   (lambda (lst val)
-    (index-of-matching lst true?)) ; replace the `true?` with an appropriate predicate
+    (index-of-matching lst true?))) ; replace the `true?` with an appropriate predicate
 
 ; (test-case "mio: first"
 ;            = 0
@@ -238,11 +239,12 @@
 
 ;; Please do not use `filter` to write `partition`.
 
-;;; (partition pred? lst) -> (list-of list?)
-;;;   pred? : predicate? (can be applied to all elements of lst)
+;;; (partition lst pred?) -> (list-of list?)
 ;;;   lst : list?
+;;;   pred? : function?
 ;;; Partitions `lst` into those values for which `pred?` holds and
 ;;; those for which it does not hold.
+;;; `pred?` must be applicable to every element of `lst`.
 (define partition
   (lambda (lst pred?)
     (list null null)))
@@ -287,16 +289,17 @@
 ;; | Extra 1: Tallying |
 ;; +-------------------+
 
-;; Write a procedure, `(tally lst pred?)`, that counts the number of
+;; Write a procedure, `(my-tally lst pred?)`, that counts the number of
 ;; values in `lst` for which the predicate holds.
 
 ;; Please don't use `filter` to write `tally`.
 
-;;; (tally lst pred?) -> integer?
+;;; (my-tally lst pred?) -> integer?
 ;;;   lst : list?
-;;;   pred? : procedure, applicable to elements of `lst`.
-;;; Counts the number of `lst` for which `pred?` holds.
-(define tally
+;;;   pred? : function?
+;;; Counts the number of elements of `lst` for which `pred?` holds.
+;;; Note that `pred?` must be applicable to all elements of `lst`.
+(define my-tally
   (lambda (lst pred?)
     0))
 
