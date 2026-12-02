@@ -45,6 +45,11 @@ Administrative stuff
 * Due Sunday, 2026-12-07
     * Project presentation decks
 * Due Tuesday, 2026-12-08
+    * [Project Reflection](https://www.gradescope.com/courses/1370413/assignments/9136483)
+    * Readings
+        * [ACM Code of Ethics](https://www.acm.org/code-of-ethics)
+        * [Feynman's Error](https://www.danmunro.ca/blog/2018/11/29/feynmans-error-on-ethical-thinking-and-drifting-nbsp)
+        * [Submit reading response on Gradescope](https://www.danmunro.ca/blog/2018/11/29/feynmans-error-on-ethical-thinking-and-drifting-nbsp)
     * Mini-Project redos
         * Please include a `CHANGES.txt` file with each redo
         * [Mini-project 2](../mps/mp02) third redo
