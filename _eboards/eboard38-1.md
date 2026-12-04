@@ -1,5 +1,5 @@
 ---
-title: "EBoard 38: Project preparatoin (Section 1)"
+title: "EBoard 38: Project preparation (Section 1)"
 number: 38
 section: eboards
 held: 2026-12-04
@@ -14,47 +14,38 @@ is working correctly).
 
 _Approximate overview_
 
-* Quizzes
-* Administrivia
-* Q&A
-* Work time
+* Quizzes (7:30--8:30)
+* Administrivia (8:30--8:45)
+* Q&A (???)
+* Work time (???--9:20)
 
 Administrative stuff
 --------------------
 
 ### Introductory Notes
 
-* I hate computers. And networks.
-* Today is our last pop quiz.
+* I finished writing and printing quizzes at 7:30 p.m. last night, and
+  did not have time to work on grading MPs. I'm not sure what' up with
+  the grders.
+    * I'm booked solid today and most of tomorrow, but will try to find some 
+      time to work on those. 
+    * I'm moving the due dates for the next redos until Thursday.
 * Please fill out [evaluation forms for the mentors and tutors](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG). Please do it TODAY!
-* Friday's LAs/quizzes will be 7:30--8:30.
-* Reminder: If you grab a quiz in one section, you may not take that quiz
-  again in another section. Doing so provides you the opportunity to look
-  up answers. Even if you don't do so, it also provides your subconscious
-  the opportunity to mull on the problem/answers.
+* There appears to be a bug in my grade report software (perhaps many bugs).
+  Lab reports are not necessarily appearing correctly. I'll work on fixing
+  that over the weekend.
 
 ### Upcoming work
 
-* Due Thursday, 2026-12-03
-    * Lab: [Higher-order recursive design](../labs/higher-order-recursion)
-        * [Submit lab on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9129592)
-        * Submit today (if you're in class)
-    * [Final project](../mps/final-project)
-        * [Submit final project on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9080373)
-* Friday, 2026-12-04
-    * Last new quiz day!
-        * New topic: Tree recursion (today's topic)
-        * New topic: Higher-order programming (Wednesday's topic)
-        * Lots of redos available
-        * Answer keys from pre-break coming soon
 * Due Sunday, 2026-12-07
-    * Project presentation decks
+    * [Project presentation decks](https://www.gradescope.com/courses/1370413/assignments/9134548/submissions)
 * Due Tuesday, 2026-12-08
     * [Project Reflection](https://www.gradescope.com/courses/1370413/assignments/9136483)
     * Readings
         * [ACM Code of Ethics](https://www.acm.org/code-of-ethics)
         * [Feynman's Error](https://www.danmunro.ca/blog/2018/11/29/feynmans-error-on-ethical-thinking-and-drifting-nbsp)
         * [Submit reading response on Gradescope](https://www.danmunro.ca/blog/2018/11/29/feynmans-error-on-ethical-thinking-and-drifting-nbsp)
+* Due Thursday, 2026-12-10
     * Mini-Project redos
         * Please include a `CHANGES.txt` file with each redo
         * [Mini-project 2](../mps/mp02) third redo
@@ -72,16 +63,48 @@ Administrative stuff
         * 2:40--4:00 p.m. (for those not in Section 3)
         * 4:00--4:30 p.m. EVERYONE
 
+### Summary of upcoming dates for MPs and LAs
+
+Sunday, 6 December 2026
+
+* LAs graded
+* MP redos graded (hopefully sooner)
+* Grade reports released
+
+Thursday, 10 December 2026
+
+* Lots of redos due (2, 3, 5)
+
+Friday, 11 December 2026
+
+* LA makeups! (outside of class)
+
+Sunday, 13 December 2026
+
+* Redos graded (expected)
+* LAs makeups graded (expected)
+
+Monday, 14 December 2026 
+
+* Tentative grades released (expected)
+
+Wednesday, 16 December 2026
+
+* LA makeups! (2--5 p.m.)
+
+Thursday, 17 December 2026
+
+* LA makeups graded (expected)
+
+Friday, 18 December 2026
+
+* LA makeups! (9 a.m.--noon, 2--5 p.m)
+* MP redos due (3, 5) at 5 p.m.
+
 ### Upcoming activities
 
 Scholarly
 
-* Thursday, 3 December 2026, 11:00 a.m.--Noon, JRC 101.
-  _Scholars' Convocation: Sherene Seikaly: From Baltimore to Beirut:
-   On the Question of Palestine_
-* Thursday, 3 December 2026, 6:00--9:00 p.m., JRC 101.
-  _The Humanities: Then, Now, and Forever_
-    * Includes dinner.
 * Tuesday, 8 December 2026, Noon--1:00 p.m., Whale Room.
   _CS Table: ???_
 * Thursday, 10 December 2026, 4:15--5:15 p.m., Science 3821.
@@ -89,8 +112,6 @@ Scholarly
 
 Artistic/Cultural
 
-* Thursday, 3 December 2026, 7:30--9:00 p.m., Sebring-Lewis.
-  _Jazz Ensemble: The Nutcracker Suite)_
 * Friday, 4 December 2026, 7:30--9:30 p.m., The Wall.
   _One Acts_
 * Saturday, 5 December 2026, 4:00--6:00 p.m., Herrick.
@@ -127,10 +148,6 @@ section's students are welcome._
 
 Wellness
 
-* Monday, 30 November 2026, 8:00--9:00 p.m., Prayer Garage in the CRSSJ.
-  _Meditation Group_
-* Wednesday, 2 December 2026, 11:00 a.m.--1:00 p.m., JRC Lobby.
-  _Mom Hugs_ (perhaps Dad Hugs, too)
 * Friday, 4 December 2026, 4:00--5:00 p.m., HSSC A1231 (The Kernel).
   _De-Stress for Success_
 * Friday, 4 December 2026, 5:00--7:00 p.m., JRC 101.
@@ -145,15 +162,9 @@ Wellness
 Misc
 
 * Fill out [the mentor/tutor evaluation](https://grinnell.co1.qualtrics.com/jfe/form/SV_cYq5rm4fPdni7gG) TODAY!
-* Wednesday, 2 December 2026, 4:10--5:00 p.m., HSSC Global Media Event Space (HSSC N1164)
-  _Study Away 1st Steps Information Session_
-* Wednesday, 2 December 2026, 6:00--8:30 p.m., HSSC Auditorium.
-  _Film Screening: Iowa and the Broken Circle_
-* Wednesday, 2 December 2026, 6:30--8:30 p.m., JRC 101.
-  _Grinnell Policy Challenge_
-* Wednesday, 2 December 2026, 8:00--9:00 p.m., Science 3820.
+* Wednesday, 9 December 2026, 8:00--9:00 p.m., Science 3820.
   _Mentor Session_
-* Thursday, 3 December 2026, 8:00--9:00 p.m., Science 3820.
+* Thursday, 10 December 2026, 8:00--9:00 p.m., Science 3820.
   _Mentor Session_
 
 ### Other good things
@@ -170,62 +181,17 @@ Q&A
 
 ### Administrative
 
-### Project
-
-### Higher-order procedures
-
 ### Miscellaneous
 
-Pop Quiz Answers
-----------------
+Project Presentation Work Time
+------------------------------
 
-1. Trees: How does tree recursion differ from list recursion?
-
-> In list recursion, we only recurse in one direction (taking the cdr),
-in tree recursion, we often have to recurse in two directions (on
-both the left and right subtrees).
-
-2. Lists: How do we divide every element in a list called `numbers`
-   by two?
-
-> `(map (r-s / 2) numbers)`.
-
-> `(map (lambda (x) (/ x 2)) numbers)`
-
-> `(let ([divide-by-two (lambda (x) (/ x 2))]) (map divide-by-two numbers))`
-
-3. Strings: What does `(substring "alphabetical" 3 7)` return?
-
-> `"habe"`
-
-4. Anonymous functions: Rewrite `(lambda (x) (string-append x "X"))` with `l-s` or `r-s`.
-
-> `(r-s string-append "X")`
-
-5. Numbers: What does `remainder` do?
-
-> Give you the remainder (what is left over) after whole number division
-  (quotient).
-
-Pop Quiz
---------
-
-1. How do you define `left-section`? (No using `l-s` or `r-s`.)
-
-2. Anonymous functions: Rewrite `(lambda (x) (string-append x "X"))` 
-with `l-s` or `r-s`.
-
-3. How is tail recursion different from direct recursion?
-
-4. What is your favorite kind of pop (soda, soda pop)? You can also
-say "I don't like soda/pop/soda pop."
-
-5. What are three other words for pop? (They don't have to have the same
-meaning as in "pop quiz".)
-
-Lab
----
-
-The correct version of the lab says "Fall 2026" at the top of the `.scm` file.
-
-Congratulations! You've made it through the last lab!
+* Remember: Five minutes (plus some time for Q&A)
+* 5--10 slides is typical
+* Typical organiation (you need not follow thi)
+    * Cover slide: Your names, project title
+    * Summary of project (original, what you were experimenting with)
+        * Might include sketches
+    * Sample output and what it demonstrates
+    * What you learned from doing this
+    * An interesting piece of code
