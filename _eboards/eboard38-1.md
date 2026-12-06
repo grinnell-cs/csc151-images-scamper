@@ -3,14 +3,13 @@ title: "EBoard 38: Project preparation (Section 1)"
 number: 38
 section: eboards
 held: 2026-12-04
-link: false
+link: true
 ---
 # {{ page.title }}
 
-_Standard start-of-class procedure_
+_Sit with your project team._
 
-**Warning! You are being recorded** (and transcribed) (provided the technology
-is working correctly).
+**Warning! You are NOT being recorded** (or transcribed) 
 
 _Approximate overview_
 
@@ -25,8 +24,8 @@ Administrative stuff
 ### Introductory Notes
 
 * I finished writing and printing quizzes at 7:30 p.m. last night, and
-  did not have time to work on grading MPs. I'm not sure what' up with
-  the grders.
+  did not have time to work on grading MPs. I'm not sure what's up with
+  the graders.
     * I'm booked solid today and most of tomorrow, but will try to find some 
       time to work on those. 
     * I'm moving the due dates for the next redos until Thursday.
@@ -55,7 +54,7 @@ Administrative stuff
         * [Mini-project 5](../mps/mp05) first redo
             * [Submit MP5 first redo on Gradescope](https://www.gradescope.com/courses/1370413/assignments/9080295)
 * Friday, 2026-12-11
-    * Quizzes only available outside of class times.
+    * LAs only available outside of class times.
         * 7:30--8:00 a.m. EVERYONE
         * 8:00--9:20 a.m. (for those not in Section 1)
         * 9:30--11:00 a.m. (for those not in Section 2)
@@ -77,7 +76,7 @@ Thursday, 10 December 2026
 
 Friday, 11 December 2026
 
-* LA makeups! (outside of class)
+* LA makeups! (outside of class time)
 
 Sunday, 13 December 2026
 
@@ -181,14 +180,18 @@ Q&A
 
 ### Administrative
 
+Can I stay after class and take more quizzes?
+
+> Sure. Try to sit in one of the corners of the classroom, if possible.
+
 ### Miscellaneous
 
 Project Presentation Work Time
 ------------------------------
 
-* Remember: Five minutes (plus some time for Q&A)
+* Remember: Five minutes (plus ~5 minutes for Q&A)
 * 5--10 slides is typical
-* Typical organiation (you need not follow thi)
+* Typical organization (you need not follow thi)
     * Cover slide: Your names, project title
     * Summary of project (original, what you were experimenting with)
         * Might include sketches

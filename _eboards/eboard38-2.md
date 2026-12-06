@@ -1,16 +1,15 @@
 ---
-title: "EBoard 38: Project preparation (Section 2)"
+title: "EBoard 38: Project presentation preparation (Section 2)"
 number: 38
 section: eboards
 held: 2026-12-04
-link: false
+link: true
 ---
 # {{ page.title }}
 
-_Standard start-of-class procedure_
+_Sit with your project team._
 
-**Warning! You are being recorded** (and transcribed) (provided the technology
-is working correctly).
+**Warning! You are NOT being recorded** (or transcribed) 
 
 _Approximate overview_
 
@@ -26,8 +25,8 @@ Administrative stuff
 ### Introductory Notes
 
 * I finished writing and printing quizzes at 7:30 p.m. last night, and
-  did not have time to work on grading MPs. I'm not sure what' up with
-  the grders.
+  did not have time to work on grading MPs. I'm not sure what's up with
+  the graders.
     * I'm booked solid today and most of tomorrow, but will try to find some 
       time to work on those. 
     * I'm moving the due dates for the next redos until Thursday.
@@ -177,6 +176,12 @@ _These do not earn tokens, but are worth your consideration._
 * Friday, 11 December 2026, 5:00--8:00 p.m., Field House.
   _Indoor Track and Field Opener_
 
+### Friday PSA
+
+* I care about you. Be well!
+* Consent is essential but insufficient. Consent is impossible when 
+  giver or receiver is impaired.
+
 Q&A
 ---
 
@@ -189,7 +194,7 @@ Project Presentation Work Time
 
 * Remember: Five minutes (plus some time for Q&A)
 * 5--10 slides is typical
-* Typical organiation (you need not follow thi)
+* Typical organiation (you need not follow this)
     * Cover slide: Your names, project title
     * Summary of project (original, what you were experimenting with)
         * Might include sketches
