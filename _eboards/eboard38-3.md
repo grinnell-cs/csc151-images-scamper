@@ -74,7 +74,7 @@ Sunday, 6 December 2026
 
 Thursday, 10 December 2026
 
-* Lots of redos due (2, 3, 5)
+* Lots of redos due (2, 4, 5)
 
 Friday, 11 December 2026
 
@@ -100,7 +100,7 @@ Thursday, 17 December 2026
 Friday, 18 December 2026
 
 * LA makeups! (9 a.m.--noon, 2--5 p.m)
-* MP redos due (3, 5) at 5 p.m.
+* MP redos due (4, 5) at 5 p.m.
 
 ### Upcoming activities
 

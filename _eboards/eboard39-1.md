@@ -3,7 +3,7 @@ title: "EBoard 39: Project presentations (Section 1)"
 number: 39
 section: eboards
 held: 2026-12-07
-link: false
+link: true
 ---
 # {{ page.title }}
 
@@ -13,7 +13,7 @@ _Sit with your project team._
 
 _Approximate overview_
 
-* Administrivia (8:30--8:45)
+* Administrivia (8:30--8:35)
 * Presentations (5+5 min each)
 
 Administrative stuff
@@ -40,7 +40,7 @@ Administrative stuff
     * Readings
         * [ACM Code of Ethics](https://www.acm.org/code-of-ethics)
         * [Feynman's Error](https://www.danmunro.ca/blog/2018/11/29/feynmans-error-on-ethical-thinking-and-drifting-nbsp)
-        * [Submit reading response on Gradescope](https://www.danmunro.ca/blog/2018/11/29/feynmans-error-on-ethical-thinking-and-drifting-nbsp)
+        * [Submit reading response on Gradescope]()
 * Due Thursday, 2026-12-10
     * Mini-Project redos
         * Please include a `CHANGES.txt` file with each redo
@@ -67,7 +67,7 @@ Monday, 7 December 2026
 
 Thursday, 10 December 2026
 
-* Lots of MP redos due (2, 3, 5)
+* Lots of MP redos due (2, 4, 5)
 
 Friday, 11 December 2026
 
@@ -77,11 +77,15 @@ Sunday, 13 December 2026
 
 * Redos graded (expected)
 * LAs makeups graded (expected)
-* Late submisions of MP redos due (2, 3, 5). No late penalty.
+* Late submisions of MP redos due (2, 4, 5). No late penalty.
 
 Monday, 14 December 2026 
 
 * Tentative grades released (expected)
+
+Tuesday, 15 December 2026
+
+* Late redos graded.
 
 Wednesday, 16 December 2026
 
@@ -94,16 +98,16 @@ Thursday, 17 December 2026
 Friday, 18 December 2026
 
 * LA makeups! (9 a.m.--noon, 2--5 p.m)
-* MP redos due (3, 5) at 5 p.m.
+* MP redos due (4, 5) at 5 p.m.
 
 ### Upcoming activities
 
 Scholarly
 
 * Tuesday, 8 December 2026, Noon--1:00 p.m., Whale Room.
-  _CS Table: ???_
+  _CS Table: Luddites_
 * Thursday, 10 December 2026, 4:15--5:15 p.m., Science 3821.
-  _CS Extras_
+  _CS Extras: Proof and AI_
 
 Artistic/Cultural
 
@@ -115,8 +119,6 @@ Artistic/Cultural
   _Opening Reception: Graphic Medicine_
 * Thursday, 10 December 2026, 7:30--8:30 p.m., Bucksbaum Rotunda.
   _Balinese Sound & Balinese Dance Ensemble_
-* Thursday, 10 December 2026, ???, ???
-  _Orchestra_
 
 Multicultural
 
@@ -162,7 +164,6 @@ Q&A
 Project Presentations
 ---------------------
 
-* What order?
 * Please be prepared to ask questions!
 
 
