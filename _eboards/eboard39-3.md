@@ -3,7 +3,7 @@ title: "EBoard 39: Project presentations (Section 3)"
 number: 39
 section: eboards
 held: 2026-12-07
-link: false
+link: true
 ---
 # {{ page.title }}
 
@@ -165,4 +165,3 @@ Project Presentations
 ---------------------
 
 * Please be prepared to ask questions!
-
