@@ -3,7 +3,7 @@ title: "EBoard 40: Ethics (Section 3)"
 number: 40
 section: eboards
 held: 2026-12-09
-link: false
+link: true
 ---
 # {{ page.title }}
 
@@ -24,6 +24,8 @@ Administrative stuff
 
 ### Introductory Notes
 
+* There are treats at the back of the room (left over from a faculty
+  lunch)
 * MP redos are due Thursday night. However, there will be no penalty for
   turning them by Sunday night. (I'll grade the Thursday night ones on
   Saturday/Sunday and anything else on Monday.)
@@ -31,15 +33,16 @@ Administrative stuff
   at about 4:10 p.m.
 * I've heard that some folks don't know about finals week. 
     * You do not have classes.
+    * There should be no Monday exam times.
     * There are reserved times for each class to give "final exams", although
       classes may use them for other things.
-    * There should be no Monday exam times.
     * We are using our times for LA makeups.
 * PLEASE come to class on Friday. Bring a laptop for End of Course Surveys
-  (if possible).
+  (if possible). We also have lots of other valuable activities. Perhaps
+  even stickers.
 * I'll be available during most days next week. Email or Teams message
   me for appointments. You can also wander by to see if I'm available.
-* I'm working on finding times for review sessions next week.
+* We're working on finding times for review sessions next week.
 
 ### Upcoming work
 
@@ -107,8 +110,6 @@ Scholarly
 
 Artistic/Cultural
 
-* Wednesday, 9 December 2026, 1:10--2:30 p.m., Bucksbaum Rotunda.
-  _Opening Reception: Graphic Medicine_
 * Thursday, 10 December 2026, 7:30--8:30 p.m., Bucksbaum Rotunda.
   _Balinese Sound & Balinese Dance Ensemble_
 
@@ -190,11 +191,51 @@ do NOT have to agree to follow professional principles._
 
 ### Which principles did you find surprising (or most surprising)?  Why?
 
+* 2.2 Maintain high standards of professional competence, conduct, and ethical practice. 
+  _Do you really have to do things precisely and correctly? Certainly, most companies don't seem to._
+* 1.2 Avoid harm.
+  _Wow. AI seems to be causing lots of harm. Why aren't companies following
+  this principle?_ (See note from Sam above.)
+* None. It's not surprising that these would be aspirational principles.
+* 3.3 Manage personnel and resources to enhance the quality of working life.
+  _It's interesting that a manager should think about more than the
+  quality and quantity of code._
+* None. I had no expectations.
+* 1.6 Respect privacy. _Facebook excepted._
+
 ### Which are your "favorite" principles? Why?
+
+* 4.2 Treat violations of the Code as inconsistent with membership in the ACM.
+  _This kind of rule belongs in all codes. Sam would prefer "Inconsistent
+  with being a computing professional."_
+* 3.1 Ensure that the public good is the central concern during all professional computing work. _It shows a concern for protecting the common good._
+* 1.1 Contribute to society and to human well-being, acknowledging that all people are stakeholders in computing. _It's a good general aspirational goal._
+* 1.4 Be fair and take action not to discriminate. _Seems especially 
+  important as we see so much bias in computing._
+* One near the end that says ...
+* 3.5 Create opportunities for members of the organization or group to grow as professionals. _It means "don't be selfish." Also valuable to think of your colleagues/employees as more than cogs._
+* 1.5 Respect the work required to produce new ideas, inventions, creative works, and computing artifacts.
+  _One should recognize the value in new ideas._
+  _Demonstrated well in modern AI. /s_
 
 ### Which principles do you expect to be hardest to follow?  Why?
 
+* 2.6 Perform work only in areas of competence.
+  _How do you gauge competence?_
+* 1.2 Avoid harm.
+  _So many companies seem to be doing harm._
+  _Is there "justified harm" (as discussed in the longer version)?_
+* 1.6 Respect privacy.
+  _It feels like many companies actively want to undermine your privacy.
+  How do you follow this guideline? Vibe coding seems to undermine this,
+  too._
+
 ### What other principles would you have liked to see? Why?
+
+* Seems fairly complete.
+* Can you code for war/violence/etc?
+* Can you take action against people who misuse your software?
+* Something about AI and LLMs / valuing human labor.
 
 A case study
 ------------
@@ -211,14 +252,41 @@ _TPS: What principles are at play? What should Stewart do (or have done)?_
 
 Principles at play
 
+* 4.1 Uphold, promote, and respect the principles of the Code.
+  _Stewart did try to do so, but ultimately failed._
+* 1.2 Avoid harm.
+  _The changes caused financial harm to the users of the software, since
+  they ended up with upgrades and protection plans that we assume they
+  didn't want._
+* 1.3 Be honest and trustworthy.
+  _Arrows have an assumed meaning, they intentionally violate that meaning._
+* 2.5 Give comprehensive and thorough evaluations of computer systems and their impacts, including analysis of possible risks.
+  _It appears that Stewart's company had not done so (or didn't want to do so)._
+* 1.4 Be fair and take action not to discriminate.
+  _This system discriminates against low-vision and red/green color-blind
+   individuals (1/12 men)._
+* 3.6 Use care when modifying or retiring systems.
+  _Updating the interface without care._
+
 What should Stewart do (or have done)?
+
+* Don't follow the customer's request exactly. Add clear disclaimers
+  about what's happening. Don't use red/green, even though the client
+  wanted you to do so. _Yay! Now you're fired. Good luck finding a new
+  job in this economy._
+* Advocate for an alternate version of the Web site that isn't so evil.
+  "Don't we have a legal obligation to provide an accessible version of
+  this site?"
+* Open a competitor. (No!) Whoops. Violates 1.7 Honor confidentiality.
+* Tell your boss and the clients that this will be discovered and, when
+  it is, their reputation will suffer. There might also be legal repurcussions.
 
 Additional thoughts
 -------------------
 
 Sam's soapbox
 
-* Speaking of right arrows
+* Speaking of right arrows.
 * Machine learning and bias
 * Software engineers are bad at predicting consequences
 
