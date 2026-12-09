@@ -3,17 +3,20 @@ title: "EBoard 40: Ethics (Section 1)"
 number: 40
 section: eboards
 held: 2026-12-09
-link: false
+link: true
 ---
 # {{ page.title }}
 
-_Sit with your project team._
+_Use the cards to determine where you sit._
 
 **Warning! You are NOT being recorded** (or transcribed) 
 
 _Approximate overview_
 
 * Administrivia 
+* Q&A
+* About the ACM Code of Ethics
+* An Exercise
 
 Administrative stuff
 --------------------
@@ -34,7 +37,7 @@ Administrative stuff
 * PLEASE come to class on Friday. Bring a laptop for End of Course Surveys
   (if possible).
 * I'll be available during most days next week. Email or Teams message
-  me for appointments.
+  me for appointments. You can also wander by to see if I'm available.
 * I'm working on finding times for review sessions next week.
 
 ### Upcoming work
@@ -115,6 +118,9 @@ Peer
 _Musical, theatric, sporting, academic, and similar events involving this 
 section's students are welcome._
 
+* Friday, 11 December 2026, 5:00--8:00 p.m., Field House.
+  _Indoor Track and Field Opener_
+
 Wellness
 
 Misc
@@ -127,9 +133,6 @@ Misc
 ### Other good things
 
 _These do not earn tokens, but are worth your consideration._
-
-* Friday, 11 December 2026, 5:00--8:00 p.m., Field House.
-  _Indoor Track and Field Opener_
 
 Q&A
 ---
@@ -175,13 +178,55 @@ CM.
 Initial reflections
 -------------------
 
+0-3
+4-8
+9-12
+13-16
+17 (if she shows up)
+
 _A think-pair-share activity._
+
+_Side note from Sam: Unlike members of other other professions (lawyers,
+doctors, engineers), computer scientists, developers, programmers, etc.
+do NOT have to agree to follow professional principles._
 
 ### Which principles did you find surprising (or most surprising)?  Why?
 
-### Which are your "favorite" principles?  Why?
+* 3.3 Manage personnel and resources to enhance the quality of working life.
+  _That's not what we've heard about industry. That's not our experience
+  in CSC-151_
+* 3.1 Ensure that the public good is the central concern during all professional computing work.
+  _That doesn't seem to be what's happening. Think about AI and data
+  centers and more. Also: We should all think about the public good!_
+* 1.7 Honor confidentiality.
+  _It seems obvious that you should protect the business you work for._
+* 1.6 Respect privacy.
+  _Many companies do not seem to. Meta is exempt /s._
+
+### Which are your "favorite" principles? Why?
+
+* 3.7 Recognize and take special care of systems that become integrated into the infrastructure of society.
+  _I hope that essential software is not vibe coded._
+* 2.6 Perform work only in areas of competence.
+  _Don't build things you don't really understand. I like that philosophy.
+  Sam notes that we need to distinguish between developing skills/knowledge 
+  (ok) and applying skills and (lack of) knowledge._
+* 1.2 Avoid harm.
+  _Please don't hurt yourself or other people. More precisely, don't let
+  the code you write hurt yourself or other people._
+* 1.1 Contribute to society and to human well-being, acknowledging that all people are stakeholders in computing.
+  _This includes responsibility to the environment._
 
 ### Which principles do you expect to be hardest to follow?  Why?
+
+* 2.6 Perform work only in areas of competence.
+  _You're going to try to find a way to do whatever you are asked to do.
+  (Is this a manager responsibility? Only ask your underlings to do work
+  in areas of competence.) Don't vibe code unless you could do it yourself._
+* 3.6 Use care when modifying or retiring systems.
+  _FAA. Often, replacement software is not as good as the old software._
+* 3.1 Ensure that the public good is the central concern during all professional computing work.
+  _Private companies will prioritize what is best for that company, not the central good._
 
 A case study
 ------------
@@ -198,6 +243,49 @@ _TPS: What principles are at play? What should Stewart do (or have done)?_
 
 Principles at play
 
+* 1.3 Be honest and trustworthy.
+  _The company was being deceitful, not honesty and trustworthy._
+* 1.6 Respect privacy.
+  _We'll come up with an argument tomorrow._
+* 2.4 Accept and provide appropriate professional review.
+  _Stewart's manager did not accept Stewart's professional review.
+  They might also have asked for external review when concerns were
+  raised._
+* 1.4 Be fair and take action not to discriminate.
+  _This discriminates against those who are visually impaired._
+* 3.1 Ensure that the public good is the central concern during all professional computing work.
+  _This does not contribute to the public good, only to client good._
+
 What should Stewart do (or have done)?
 
+* He reported it to his manager. That seems like an appropriate first step.
+* 2.5 Give comprehensive and thorough evaluations of computer systems and their impacts, including analysis of possible risks. _Yup, Stewart did this._
+* 2.7 Foster public awareness and understanding of computing, related technologies, and their consequences. _Should Stewart have been a whistleblower?_
+* Go over the manager's head and contact the client directly?
+    * "Think about the fallout when this is discovered"
+* Refuse to work on the software? (Once upon a time, this was reasonable,
+  because competent programmers were in high demand.)
+* Sabotage the software?
+* Are the client needs formalized? If so, use it in whistleblowing.
+* See if you can follow the client requirements without sabotaging the
+  code of ethics (e.g., choose shades of red and green that can be
+  distinguished, add pop-ups).
 
+Additional thoughts
+-------------------
+
+Sam's soapbox
+
+* Speaking of right arrow, what does a right arrow mean on a survey?
+  Usually, move forward. (It would be nice if those buttons were "submit",
+  and if people provided back buttons on surveys.)
+* Computer scientists are bad at considering consequences.
+
+How should we address these issues in Grinnell's CS curriculum?
+
+* Tell students to use more care in coding.
+* Explain potential consequences.
+* Have a required ethics course (maybe at the 100 level). Or maybe a
+  required half-course.
+* Integrate ethics into every single course. Both implicitly and
+  explicitly.
